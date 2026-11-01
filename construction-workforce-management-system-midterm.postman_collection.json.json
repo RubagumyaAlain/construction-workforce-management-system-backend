@@ -1,0 +1,1117 @@
+{
+  "info": {
+    "name": "construction-workforce-management-system-midterm.postman_collection.json",
+    "description": null,
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Assignment",
+      "item": [
+        {
+          "name": "D1",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/save",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "save"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "\n  {\n    \"assignmentDate\": \"2026-11-03\",\n    \"task\": \"Install drainage piping\",\n    \"laborer\": { \"id\": \"44237069-6958-4562-88b9-126591767837\" },\n    \"engineer\": { \"id\": \"4deaa531-7a43-408f-bc14-f161b96e8f0e\" }\n  }\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": " Get all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/all",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "all"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Get by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/a0737abf-b582-4e7a-ae4f-1e8645bfebec",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "a0737abf-b582-4e7a-ae4f-1e8645bfebec"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost/8083/api/assignments/update/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "8083",
+                "api",
+                "assignments",
+                "update",
+                ""
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"assignmentDate\": \"2026-11-03\",\n    \"engineer\": {\n      \"email\": \"hakizaema@example.com\",\n      \"firstName\": \"Emanuel\",\n      \"id\": \"4deaa531-7a43-408f-bc14-f161b96e8f0e\",\n      \"lastName\": \"Hakiza\",\n      \"site\": {\n        \"id\": \"3a40726f-4df3-4c30-86bd-c1ec6e5866d8\",\n        \"name\": \"phase4\",\n        \"siteNumber\": 104\n      },\n      \"workCategories\": []\n    },\n    \"id\": \"da131822-37fb-40d9-af12-cd0818154aa4\",\n    \"laborer\": {\n      \"firstName\": \"Aline\",\n      \"id\": \"44237069-6958-4562-88b9-126591767837\",\n      \"lastName\": \"Uwimana\",\n      \"phone\": \"+250788123001\",\n      \"province\": \"Kigali\",\n      \"workerNumber\": \"WRK-2026-001\"\n    },\n    \"status\": \"PLANNED\",\n    \"task\": \"Install drainage piping\"\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "B2",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/by-status?status=PLANNED",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "by-status"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "PLANNED"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "B3",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/between?start=2026-10-01&end=2026-11-30",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "between"
+              ],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "2026-10-01"
+                },
+                {
+                  "key": "end",
+                  "value": "2026-11-30"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "D2",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/da131822-37fb-40d9-af12-cd0818154aa4/status?status=IN_PROGRESS",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "da131822-37fb-40d9-af12-cd0818154aa4",
+                "status"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "IN_PROGRESS"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "F1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/stats/by-status",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "stats",
+                "by-status"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "F2",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/cancel-day?engineerId=4deaa531-7a43-408f-bc14-f161b96e8f0e&date=2026-11-03",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "cancel-day"
+              ],
+              "query": [
+                {
+                  "key": "engineerId",
+                  "value": "4deaa531-7a43-408f-bc14-f161b96e8f0e"
+                },
+                {
+                  "key": "date",
+                  "value": "2026-11-03"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "E3a",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/assignments/delete/ed098003-6390-4499-a8f6-c0254adf9832",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "assignments",
+                "delete",
+                "ed098003-6390-4499-a8f6-c0254adf9832"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "WorkCategory",
+      "item": [
+        {
+          "name": "Save",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-categories/save",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-categories",
+                "save"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\":\"Electrical\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Get all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-categories/all",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-categories",
+                "all"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Get by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-categories/b8aad77d-0a86-4169-ab7f-65e20704adbf",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-categories",
+                "b8aad77d-0a86-4169-ab7f-65e20704adbf"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-categories/update/4729ae77-de7c-4d3b-949c-6ea49f1d0180",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-categories",
+                "update",
+                "4729ae77-de7c-4d3b-949c-6ea49f1d0180"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Plumbing\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-categories/delete/f44eaae3-0320-4887-a14a-d8d358da71bc",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-categories",
+                "delete",
+                "f44eaae3-0320-4887-a14a-d8d358da71bc"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "C3 - Unused work categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-categories/unused",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-categories",
+                "unused"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Site",
+      "item": [
+        {
+          "name": "Site - Save",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/sites/save",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "sites",
+                "save"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Phase5\",\n  \"siteNumber\": 106\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Site - Get all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/sites/all",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "sites",
+                "all"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Site - Get by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/sites/5030f076-50b2-4aee-a61b-441ff49ae9e1",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "sites",
+                "5030f076-50b2-4aee-a61b-441ff49ae9e1"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Site - Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/sites/update/5030f076-50b2-4aee-a61b-441ff49ae9e1",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "sites",
+                "update",
+                "5030f076-50b2-4aee-a61b-441ff49ae9e1"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": " {\n  \"id\": \"5030f076-50b2-4aee-a61b-441ff49ae9e1\",\n  \"name\": \"Phase2\",\n  \"siteNumber\": 102\n } ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Site - Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/sites/delete/99c230e0-4feb-4bfa-b9a3-a816eabb0c7b",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "sites",
+                "delete",
+                "99c230e0-4feb-4bfa-b9a3-a816eabb0c7b"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "C2 - Free sites",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/sites/free",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "sites",
+                "free"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Engineer",
+      "item": [
+        {
+          "name": "Engineer - Save",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/save",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "save"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\":\"Abimana\",\n  \"lastName\":\"Jerome\",\n  \"email\":\"Abi@example.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Engineer - Get all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/all",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "all"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "get by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/f397f83b-765c-4328-8ab5-2f05d9633378",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "f397f83b-765c-4328-8ab5-2f05d9633378"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/update/f397f83b-765c-4328-8ab5-2f05d9633378",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "update",
+                "f397f83b-765c-4328-8ab5-2f05d9633378"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"richMuga@example.com\",\n    \"firstName\": \"Muganga\",\n    \"id\": \"f397f83b-765c-4328-8ab5-2f05d9633378\",\n    \"lastName\": \"Richard\",\n    \"site\": {\n      \"id\": \"5030f076-50b2-4aee-a61b-441ff49ae9e1\",\n      \"name\": \"Phase2\",\n      \"siteNumber\": 102\n    },\n    \"workCategories\": [\n      {\n      \"id\":\"4729ae77-de7c-4d3b-949c-6ea49f1d0180\"\n    }\n    ]\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/delete/5f36b473-9298-4e6c-8192-1d767eb674ce",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "delete",
+                "5f36b473-9298-4e6c-8192-1d767eb674ce"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": " C1 - Engineers by work category",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/by-work-category?name=Plumbing",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "by-work-category"
+              ],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "Plumbing"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "D3 - Add work category to engineer",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/fe3b3f10-64d8-41e1-b3c6-c99cdd42bab2/work-categories/9ad7f1b1-475c-478a-88aa-0e5d1a5ae7e8",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "fe3b3f10-64d8-41e1-b3c6-c99cdd42bab2",
+                "work-categories",
+                "9ad7f1b1-475c-478a-88aa-0e5d1a5ae7e8"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "D4 - Change engineer site",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/engineers/f397f83b-765c-4328-8ab5-2f05d9633378/site?siteNumber=105",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "engineers",
+                "f397f83b-765c-4328-8ab5-2f05d9633378",
+                "site"
+              ],
+              "query": [
+                {
+                  "key": "siteNumber",
+                  "value": "105"
+                }
+              ],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Laborer",
+      "item": [
+        {
+          "name": "E1 - Save work report",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/save?assignmentId=eab9b680-a4cd-4153-823b-676212029cb3",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "save"
+              ],
+              "query": [
+                {
+                  "key": "assignmentId",
+                  "value": "eab9b680-a4cd-4153-823b-676212029cb3"
+                }
+              ],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"taskName\":\"masonary\",\n  \"description\":\"wall masonary\",\n  \"hoursWorked\": 3,\n  \"reportDate\": 2026-11-30\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Get all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/all",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "all"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Get by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/f95d3728-2a21-4986-81ac-9d0db58dfdf6",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "f95d3728-2a21-4986-81ac-9d0db58dfdf6"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": " E2 - Reports by laborer",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/laborer/WRK-2026-005",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "laborer",
+                "WRK-2026-005"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "E3b - Delete work report",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/delete/{id}",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "delete",
+                "{id}"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "B1 - Laborers by province",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/laborers/by-province?province=Kigali",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "laborers",
+                "by-province"
+              ],
+              "query": [
+                {
+                  "key": "province",
+                  "value": "Kigali"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "C4 - Laborers of engineer",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/laborers/of-engineer/{engineerId}",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "laborers",
+                "of-engineer",
+                "{engineerId}"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "WorkReport",
+      "item": [
+        {
+          "name": "E1 - Save work report",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/save?assignmentId={assignmentId}` | `{\"taskName\":\"Slab pour\",\"description\":\"Done\",\"hoursWorked\":8,\"reportDate\":\"2026-11-10\"}",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "save"
+              ],
+              "query": [
+                {
+                  "key": "assignmentId",
+                  "value": "{assignmentId}` | `{\"taskName\":\"Slab pour\",\"description\":\"Done\",\"hoursWorked\":8,\"reportDate\":\"2026-11-10\"}"
+                }
+              ],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Get all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/all`",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "all`"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Get by id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/{id}",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "{id}"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "E2 - Reports by laborer ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/laborer/{workerNumber}",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "laborer",
+                "{workerNumber}"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "E3b - Delete work report",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "http://localhost:8083/api/work-reports/delete/{id}",
+              "protocol": "http",
+              "host": [
+                "localhost:8083"
+              ],
+              "path": [
+                "api",
+                "work-reports",
+                "delete",
+                "{id}"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": []
+}
